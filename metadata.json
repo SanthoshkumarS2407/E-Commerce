@@ -1,0 +1,6 @@
+{
+  "name": "MobileHub",
+  "description": "A premium e-commerce smartphone shopping platform featuring real-time product comparison, catalog search, filters, responsive light and dark themes, user cart, user profile, reviews, checkout, and a robust administrative dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
